@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Christin Lin — Tutor & Software Engineer | Seattle</title>
+  <meta name="description" content="Christin Lin — Software Engineer & experienced tutor. Subjects: development, software, chemistry, electrical engineering, circuits, science, biochemistry, Chinese, English, math up to calculus. Virtual & Seattle-based." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#98a0b3;
+      --accent:#6ee7b7;
+      --glass: rgba(255,255,255,0.03);
+      --max-w:1100px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;color:#e6eef6;background:linear-gradient(180deg,#071021 0%, #07172a 60%);}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:var(--max-w);margin:32px auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#1f2937,#0b1220);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:20px}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+
+    nav{display:flex;gap:12px;align-items:center}
+    .btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;cursor:pointer}
+    .cta{background:linear-gradient(90deg,var(--accent),#4fd1c5);color:#042224;border:none;padding:10px 14px;border-radius:12px;font-weight:700}
+
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:24px}
+    .card{background:var(--card);padding:20px;border-radius:14px;box-shadow:0 6px 18px rgba(4,8,15,0.6);}
+
+    .subjects{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .chip{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted);}
+
+    .rates{display:flex;gap:12px;flex-direction:column;margin-top:12px}
+    .rate{display:flex;justify-content:space-between;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);}
+    .small{font-size:13px;color:var(--muted)}
+
+    .skills-list{list-style:none;padding:0;margin:8px 0 0}
+    .skills-list li{padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.03);}
+
+    footer{margin-top:30px;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:920px){
+      .grid{grid-template-columns:1fr;}
+      .brand h1{font-size:20px}
+    }
+
+    /* small hero */
+    .hero{display:flex;flex-direction:column;gap:12px}
+    .meta{display:flex;gap:12px;align-items:center}
+
+    .socials{display:flex;gap:8px}
+    .socials a{padding:8px;border-radius:8px;background:rgba(255,255,255,0.02)}
+
+    .testimonials{margin-top:12px}
+    .testimonial{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.015),transparent);}
+
+    /* fine touches */
+    .badge{font-size:12px;padding:6px 8px;border-radius:999px;background:rgba(255,255,255,0.03);display:inline-block}
+    .location{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">CL</div>
+        <div>
+          <h1>Christin Lin</h1>
+          <p class="lead">Software Engineer • Freelance Tutor — Seattle, WA (virtual available)</p>
+          <div class="meta">
+            <span class="badge">Hourly: $45 (<10 lessons)</span>
+            <span class="badge">Package: $40/hr (10-class pack)</span>
+            <span class="location">Virtual & Seattle-based</span>
+          </div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#subjects">Subjects</a>
+        <a class="btn" href="#rates">Rates</a>
+        <a class="cta" id="bookBtn" href="REPLACE_WITH_GOOGLE_FORM_URL" target="_blank" rel="noopener">Book / Contact</a>
+      </nav>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div class="hero">
+          <h2 id="about">About</h2>
+          <p style="color:var(--muted);">Hi — I’m Christin. I’m a software engineer and experienced private tutor offering one-on-one lessons and enrichment sessions. I work with students across ages and levels, from elementary enrichment to college-level subjects. Lessons are friendly, practical, and tailored to each learner’s goals.</p>
+
+          <h3 style="margin-top:16px">What I teach</h3>
+          <div id="subjects" class="subjects">
+            <span class="chip">Software development</span>
+            <span class="chip">Programming</span>
+            <span class="chip">Chemistry & Biochemistry</span>
+            <span class="chip">Electrical engineering & circuits</span>
+            <span class="chip">General science</span>
+            <span class="chip">Math (up to Calculus)</span>
+            <span class="chip">Chinese (中文)</span>
+            <span class="chip">English</span>
+            <span class="chip">Test prep & enrichment</span>
+          </div>
+
+          <h3 style="margin-top:16px">Who I work with</h3>
+          <ul class="skills-list">
+            <li>Beginner to advanced learners in CS & programming</li>
+            <li>High school & college students in chemistry and circuits</li>
+            <li>Adult learners studying English or Chinese</li>
+            <li>Students preparing for specific projects, classes, or exams</li>
+          </ul>
+
+          <h3 style="margin-top:16px">Approach</h3>
+          <p class="small" style="color:var(--muted)">I prioritize clear explanations, practical exercises, and building confidence. Sessions include examples, guided practice, and follow-up resources. I adapt style and pace to each student.</p>
+
+          <div style="display:flex;gap:10px;margin-top:14px">
+            <a class="cta" href="REPLACE_WITH_GOOGLE_FORM_URL" target="_blank" rel="noopener">Book a session</a>
+            <a class="btn" href="https://www.linkedin.com/in/christinlin/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+
+          <div class="testimonials" style="margin-top:18px">
+            <h4>What students say</h4>
+            <div class="testimonial">"Great explanations and patient teacher — helped me ace my circuits lab." — Student A</div>
+            <div class="testimonial" style="margin-top:8px">"Flexible, organized, and excellent at explaining calculus concepts." — Student B</div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h3 id="rates">Rates & Packages</h3>
+        <div class="rates">
+          <div class="rate">
+            <div>
+              <strong>Pack of 10 classes</strong>
+              <div class="small">Billed per hour at $40/hr — recommended for steady progress</div>
+            </div>
+            <div style="align-self:center">$40/hr</div>
+          </div>
+
+          <div class="rate">
+            <div>
+              <strong>Single / short packages (&lt;10)</strong>
+              <div class="small">Flexible hourly sessions</div>
+            </div>
+            <div style="align-self:center">$45/hr</div>
+          </div>
+
+          <div style="margin-top:12px;font-size:13px;color:var(--muted)">Session length: typically 45–60 minutes. Payment & scheduling details arranged after contact.</div>
+        </div>
+
+        <h3 style="margin-top:18px">Quick Facts</h3>
+        <ul style="padding-left:16px;color:var(--muted);">
+          <li>Location: Seattle, WA (virtual lessons worldwide)</li>
+          <li>Experience: Software engineering + tutoring across STEM & languages</li>
+          <li>Format: 1:1 lessons, project help, enrichment sessions</li>
+        </ul>
+
+        <div style="margin-top:14px">
+          <a class="cta" href="REPLACE_WITH_GOOGLE_FORM_URL" target="_blank" rel="noopener">Contact / Book</a>
+        </div>
+
+        <h3 style="margin-top:18px">Contact</h3>
+        <p class="small" style="color:var(--muted)">Please use the booking link to request times, subjects, and student level. You can also share goals/syllabus so lessons are ready on day one.</p>
+      </aside>
+    </main>
+
+    <footer class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>© <strong>Christin Lin</strong> • Seattle, WA</div>
+        <div style="display:flex;gap:12px;align-items:center">
+          <a href="https://www.linkedin.com/in/christinlin/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:christin@example.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Smooth scroll to anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    });
+
+    // Replace placeholder link reminder in console
+    const placeholders = document.querySelectorAll('a[href="REPLACE_WITH_GOOGLE_FORM_URL"]');
+    if(placeholders.length) console.info('Reminder: replace REPLACE_WITH_GOOGLE_FORM_URL with your Google Form link in the HTML.');
+  </script>
+</body>
+</html>
